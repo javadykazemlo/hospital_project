@@ -17,7 +17,7 @@ A console-based hospital management system developed in C++ for managing patient
 ## How to Build
 
 ```bash
-git clone https://github.com/your-username/Hospital-Management-System.git
+git clone https://github.com/javadykazemlo/Hospital-Management-System.git
 cd Hospital-Management-System
 g++ *.cpp -o hospital
 ./hospital
